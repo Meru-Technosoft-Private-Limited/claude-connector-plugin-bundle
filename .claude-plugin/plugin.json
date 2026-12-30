@@ -10,7 +10,7 @@
   "homepage": "https://hellobooks.ai",
   "repository": "https://github.com/Meru-Technosoft-Private-Limited/claude-connector-plugin-bundle",
   "keywords": ["accounting", "invoicing", "bookkeeping", "finance", "bills", "reports"],
-  "icon": "./assets/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://hellobooks.ai",
   "supportUrl": "https://hellobooks.ai/contact",
   "privacyPolicyUrl": "https://hellobooks.ai/privacy-policy",
