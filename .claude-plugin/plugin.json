@@ -1,0 +1,18 @@
+{
+  "name": "hellobooks-accounting",
+  "version": "1.0.0",
+  "description": "Create and read invoices, bills, payments, customers, vendors, items, journals and financial reports in your HelloBooks accounting books.",
+  "author": {
+    "name": "HelloBooks",
+    "email": "support@hellobooks.ai",
+    "url": "https://hellobooks.ai"
+  },
+  "homepage": "https://hellobooks.ai",
+  "repository": "https://github.com/Meru-Fin-Tech/hellobooks-connector-bundle",
+  "keywords": ["accounting", "invoicing", "bookkeeping", "finance", "bills", "reports"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://hellobooks.ai",
+  "supportUrl": "https://hellobooks.ai/contact",
+  "privacyPolicyUrl": "https://hellobooks.ai/privacy-policy",
+  "termsOfServiceUrl": "https://hellobooks.ai/terms-and-conditions"
+}

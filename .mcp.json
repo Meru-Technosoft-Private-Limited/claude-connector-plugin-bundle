@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "hellobooks": {
+      "type": "http",
+      "url": "https://mcp.hellobooks.ai/claude"
+    },
+    "hellobooks-advanced": {
+      "type": "http",
+      "url": "https://mcp.hellobooks.ai/claude-extra"
+    }
+  }
+}
